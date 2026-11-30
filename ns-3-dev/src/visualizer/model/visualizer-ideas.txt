@@ -1,0 +1,9 @@
+- List of all nodes, navigator;
+- Represent individual NetDevices in Nodes;
+- Colorize flows; possible approaches:
+  - Apply color based on hash function of ethertype, IP packet type, L4 destination port;
+  - Programmatically marked flows;
+     - Packet tags?
+  - Present a GUI to show applications and set color for each one;
+  - Problems:
+     > How about multiple flows?  How to represent them simultaneously?
